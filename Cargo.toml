@@ -1,0 +1,8 @@
+[package]
+name = "task3-gas-cal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ethers = { version = "2.0.14", features = ["rustls"] }
+tokio = { version = "1.49.0", features = ["full"] }
